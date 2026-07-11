@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="min-h-[80vh] flex items-center justify-center">
+    <div class="max-w-5xl w-full px-4 fade-in-up">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">Choose Your Path</h1>
+            <p class="text-xl text-gray-600">Select your role to continue</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- User Login Card -->
+            <a href="{{ url_for('login_user') }}"
+                class="group relative overflow-hidden rounded-3xl glass-card p-8 hover-scale transition-all duration-300 hover:shadow-2xl border-2 border-transparent hover:border-green-500">
+                <div
+                    class="absolute inset-0 bg-gradient-to-br from-green-50 to-emerald-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                </div>
+                <div class="relative z-10 text-center">
+                    <div
+                        class="w-24 h-24 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-5xl">🥗</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-3">User Login</h2>
+                    <p class="text-gray-600 mb-6">Access your personalized diet plans, track your meals, and monitor
+                        your progress.</p>
+                    <span
+                        class="inline-flex items-center text-green-600 font-bold group-hover:translate-x-1 transition-transform">
+                        Login as User <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- Nutritionist Login Card -->
+            <a href="{{ url_for('login_nutritionist') }}"
+                class="group relative overflow-hidden rounded-3xl glass-card p-8 hover-scale transition-all duration-300 hover:shadow-2xl border-2 border-transparent hover:border-blue-500">
+                <div
+                    class="absolute inset-0 bg-gradient-to-br from-blue-50 to-indigo-50 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                </div>
+                <div class="relative z-10 text-center">
+                    <div
+                        class="w-24 h-24 mx-auto bg-blue-100 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <span class="text-5xl">👨‍⚕️</span>
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-3">Nutritionist Login</h2>
+                    <p class="text-gray-600 mb-6">Manage client plans, review medical conditions, and provide expert
+                        guidance.</p>
+                    <span
+                        class="inline-flex items-center text-blue-600 font-bold group-hover:translate-x-1 transition-transform">
+                        Login as Nutritionist <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </span>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

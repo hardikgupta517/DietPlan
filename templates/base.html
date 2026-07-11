@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan AI - Smart Indian Diet Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            min-height: 100vh;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #16a34a, #2563eb);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hover-scale {
+            transition: transform 0.2s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 antialiased flex flex-col min-h-screen">
+    <nav class="glass sticky top-0 z-50 border-b border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="/" class="text-2xl font-bold tracking-tight flex items-center gap-2">
+                        <span class="text-3xl">🥗</span>
+                        <span><span class="text-green-600">NutriPlan</span><span class="text-blue-600">AI</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="/" class="text-gray-600 hover:text-green-600 font-medium transition-colors">Home</a>
+                    <a href="/#about" class="text-gray-600 hover:text-green-600 font-medium transition-colors">About
+                        Us</a>
+                    <a href="#contact" class="text-gray-600 hover:text-green-600 font-medium transition-colors">Contact
+                        Us</a>
+
+
+
+                    {% if logged_in %}
+                    <a href="/logout"
+                        class="px-5 py-2 rounded-full bg-white border border-gray-200 text-gray-700 font-medium hover:bg-gray-50 transition-all shadow-sm hover:shadow-md">
+                        Logout
+                    </a>
+                    {% else %}
+                    <a href="/login"
+                        class="px-5 py-2 rounded-full bg-green-600 text-white font-medium hover:bg-green-700 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">Login</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="mt-auto border-t border-gray-200/50 bg-white/50 backdrop-blur-sm" id="contact">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+                <div>
+                    <h3 class="font-bold text-xl mb-6 text-gray-900">Contact Us</h3>
+                    <div class="space-y-3">
+                        <p class="text-gray-600 flex items-center gap-2">
+                            <span>📞</span> +91 6726387263
+                        </p>
+                        <p class="text-gray-600 flex items-center gap-2">
+                            <span>✉️</span> support@nutriplan.ai
+                        </p>
+                        <p class="text-gray-600 flex items-center gap-2">
+                            <span>📍</span> 123 Wellness Street, Health City
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-xl mb-6 text-gray-900">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="/" class="text-gray-600 hover:text-green-600 transition-colors">Home</a></li>
+                        <li><a href="/#about" class="text-gray-600 hover:text-green-600 transition-colors">About Us</a>
+                        </li>
+                        <li><a href="/login" class="text-gray-600 hover:text-green-600 transition-colors">Login</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-xl mb-6 text-gray-900">Follow Us</h3>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-3xl hover:scale-110 transition-transform">📘</a>
+                        <a href="#" class="text-3xl hover:scale-110 transition-transform">🐦</a>
+                        <a href="#" class="text-3xl hover:scale-110 transition-transform">📸</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 text-center">
+                <p class="text-gray-500 text-sm">© 2025 NutriPlan AI. Crafted with ❤️ for healthy living.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

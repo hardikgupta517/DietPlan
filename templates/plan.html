@@ -1,0 +1,319 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-5xl mx-auto fade-in-up">
+    <!-- Status Badge & Patient ID -->
+    <div class="mb-8 flex flex-col items-center justify-center">
+        {% if plan.patient_id %}
+        <div class="mb-4 text-gray-500 font-mono text-sm bg-gray-100 px-3 py-1 rounded-lg">
+            Patient ID: <span class="font-bold text-gray-700">{{ plan.patient_id }}</span>
+        </div>
+        {% endif %}
+        {% if plan.status == 'AI-Generated' %}
+        <span
+            class="inline-flex items-center px-6 py-2 rounded-full text-sm font-bold bg-green-100 text-green-800 shadow-sm border border-green-200">
+            <svg class="mr-2 h-5 w-5 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                    clip-rule="evenodd" />
+            </svg>
+            AI-Generated Plan
+        </span>
+        {% elif plan.status == 'Nutritionist Verified' %}
+        <span
+            class="inline-flex items-center px-6 py-2 rounded-full text-sm font-bold bg-blue-100 text-blue-800 shadow-sm border border-blue-200">
+            <svg class="mr-2 h-5 w-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                    d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                    clip-rule="evenodd" />
+            </svg>
+            Nutritionist Verified
+        </span>
+        {% elif plan.status == 'Pending Approval' %}
+        <span
+            class="inline-flex items-center px-6 py-2 rounded-full text-sm font-bold bg-purple-100 text-purple-800 shadow-sm border border-purple-200">
+            <svg class="mr-2 h-5 w-5 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                    d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"
+                    clip-rule="evenodd" />
+            </svg>
+            Waiting for Approval
+        </span>
+        {% else %}
+        <span
+            class="inline-flex items-center px-6 py-2 rounded-full text-sm font-bold bg-yellow-100 text-yellow-800 shadow-sm border border-yellow-200">
+            <svg class="mr-2 h-5 w-5 text-yellow-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd"
+                    d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z"
+                    clip-rule="evenodd" />
+            </svg>
+            Pending Review
+        </span>
+        {% endif %}
+    </div>
+
+    <!-- Progress Bar (Reversed: Weight Loss Journey) -->
+    <div class="mb-8 glass-card p-6 rounded-xl">
+        {% set plan_duration = plan.duration|default(1) %}
+        {% set total_days = plan_duration * 30 %}
+        {% set current_day = plan.current_day|default(0) %}
+        {% set progress = (current_day / total_days * 100) if total_days > 0 else 0 %}
+        <div class="flex justify-between items-end mb-2">
+            <h4 class="font-bold text-gray-700">Your Journey</h4>
+            <span class="text-sm font-medium text-green-600">Day {{ current_day }} of {{ total_days }}</span>
+        </div>
+        <div class="w-full bg-gray-200 rounded-full h-4 overflow-hidden">
+            <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-4 rounded-full transition-all duration-1000"
+                style="width: {{ progress }}%"></div>
+        </div>
+        <p class="text-xs text-gray-500 mt-2 text-right">{{ progress|round|int }}% Completed</p>
+    </div>
+
+    <!-- Summary Card -->
+    <div class="glass-card rounded-2xl overflow-hidden mb-8">
+        <div class="px-6 py-6 sm:px-8 border-b border-gray-200/50 flex justify-between items-center">
+            <div>
+                <h3 class="text-2xl font-bold text-gray-900">Your Personalized Meal Plan</h3>
+                <p class="mt-1 text-gray-500">Tailored for your {{ plan.user_details.goal.replace('_', ' ') }} goal.</p>
+            </div>
+            {% if plan.bmi %}
+            <div class="text-right">
+                <div class="text-3xl font-bold text-gray-900">{{ plan.bmi }}</div>
+                <div class="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-1 rounded-lg inline-block mt-1 tracking-wider uppercase">{{ plan.bmi_status }}</div>
+            </div>
+            {% endif %}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-gray-200/50 bg-white/50">
+            <div class="px-6 py-6 text-center hover:bg-white/80 transition-colors">
+                <dt class="text-sm font-medium text-gray-500 uppercase tracking-wider">Total Calories</dt>
+                <dd class="mt-2 text-3xl font-bold text-gray-900">{{ plan.calories }} <span
+                        class="text-lg font-medium text-gray-500">kcal</span></dd>
+            </div>
+            <div class="px-6 py-6 text-center hover:bg-white/80 transition-colors">
+                <dt class="text-sm font-medium text-gray-500 uppercase tracking-wider">Daily Grocery Cost</dt>
+                <dd class="mt-2 text-3xl font-bold text-gray-900">₹{{ plan.cost }}</dd>
+            </div>
+            <div class="px-6 py-6 text-center hover:bg-white/80 transition-colors">
+                <dt class="text-sm font-medium text-gray-500 uppercase tracking-wider">Subscription</dt>
+                <dd class="mt-2 text-3xl font-bold text-gray-900">₹{{ plan.subscription_fee|default(500) }}</dd>
+                {% set plan_dur = plan.duration|default(1) %}
+                <dd class="text-sm text-gray-500">{{ plan_dur }} Month{% if plan_dur > 1 %}s{% endif %}</dd>
+            </div>
+        </div>
+    </div>
+
+    <!-- Macros Card -->
+    {% if plan.macros %}
+    <div class="mb-8 glass-card rounded-2xl overflow-hidden p-6">
+        <h4 class="text-xl font-bold text-gray-900 mb-4 flex items-center"><span class="mr-2 text-2xl">🔥</span> Daily Macros Breakdown</h4>
+        <div class="grid grid-cols-3 gap-4 text-center">
+            <div class="bg-blue-50 rounded-xl p-4 border border-blue-100">
+                <div class="text-sm font-bold text-blue-600 uppercase tracking-wide">Carbs</div>
+                <div class="text-3xl font-bold text-gray-900 my-1">{{ plan.macros.carbs_g }}g</div>
+                <div class="text-xs font-medium text-gray-500">50% of diet</div>
+            </div>
+            <div class="bg-red-50 rounded-xl p-4 border border-red-100">
+                <div class="text-sm font-bold text-red-600 uppercase tracking-wide">Protein</div>
+                <div class="text-3xl font-bold text-gray-900 my-1">{{ plan.macros.protein_g }}g</div>
+                <div class="text-xs font-medium text-gray-500">30% of diet</div>
+            </div>
+            <div class="bg-yellow-50 rounded-xl p-4 border border-yellow-100">
+                <div class="text-sm font-bold text-yellow-600 uppercase tracking-wide">Fats</div>
+                <div class="text-3xl font-bold text-gray-900 my-1">{{ plan.macros.fats_g }}g</div>
+                <div class="text-xs font-medium text-gray-500">20% of diet</div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Meals Timeline -->
+        <div class="lg:col-span-2 space-y-6">
+            <h4 class="text-xl font-bold text-gray-900 flex items-center">
+                <span class="bg-green-100 p-2 rounded-lg mr-3">🍽️</span> Daily Menu
+            </h4>
+
+            <div class="space-y-4">
+                {% for meal_type, meal_name in plan.meals.items() %}
+                <div class="glass-card p-6 rounded-xl hover-scale meal-card" data-meal-type="{{ meal_type }}">
+                    <div class="flex items-start justify-between">
+                        <div class="flex items-center">
+                            <div
+                                class="flex-shrink-0 h-12 w-12 rounded-full bg-green-100 flex items-center justify-center text-2xl">
+                                {% if 'breakfast' in meal_type %}🌅{% elif 'lunch' in meal_type %}🍛{% elif 'dinner' in
+                                meal_type %}🌙{% else %}🍎{% endif %}
+                            </div>
+                            <div class="ml-4">
+                                <h5 class="text-sm font-medium text-gray-500 uppercase">{{ meal_type.replace('_', ' ')
+                                    }}</h5>
+                                <p class="text-lg font-semibold text-gray-900">{{ meal_name }}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tracking -->
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <div class="flex space-x-3">
+                            <button
+                                class="meal-btn-complete px-3 py-1 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-green-100 hover:text-green-700 transition-colors"
+                                onclick="markMeal('{{ meal_type }}', 'completed', this)">
+                                ✅ Completed
+                            </button>
+                            <button
+                                class="meal-btn-incomplete px-3 py-1 rounded-full text-xs font-medium bg-gray-100 text-gray-600 hover:bg-red-100 hover:text-red-700 transition-colors"
+                                onclick="markMeal('{{ meal_type }}', 'incomplete', this)">
+                                ❌ Not Completed
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Form (Hidden by default) -->
+                    <div id="feedback-{{ meal_type }}" class="hidden mt-3">
+                        <textarea class="w-full p-2 border rounded-md text-sm"
+                            placeholder="Why did you skip this meal?"></textarea>
+                        <button class="mt-1 px-3 py-1 bg-blue-500 text-white text-xs rounded hover:bg-blue-600"
+                            onclick="alert('Feedback sent to Nutritionist!')">Send Feedback</button>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- Complete Day Button -->
+            <div class="mt-8 text-center">
+                <form action="{{ url_for('complete_day', plan_id=plan.id) }}" method="POST">
+                    <button type="submit" id="complete-day-btn" disabled
+                        class="w-full sm:w-auto px-8 py-4 bg-gray-300 text-white font-bold rounded-full text-lg shadow-lg transition-all transform cursor-not-allowed">
+                        🎉 Completed My Day
+                    </button>
+                </form>
+                <p class="text-sm text-gray-500 mt-2">Mark all meals to complete your day!</p>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="space-y-6">
+            <!-- Water Tracker -->
+            <h4 class="text-xl font-bold text-gray-900 flex items-center">
+                <span class="bg-blue-100 p-2 rounded-lg mr-3">💧</span> Daily Water
+            </h4>
+            <div class="glass-card rounded-xl p-6 text-center">
+                <p class="text-sm font-medium text-gray-500 mb-4">Drink 8 glasses of water today!</p>
+                <div class="grid grid-cols-4 gap-3 justify-items-center" id="water-tracker">
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                    <button class="water-glass text-3xl opacity-40 hover:opacity-100 transition-all transform hover:scale-110" onclick="toggleWater(this)">🥛</button>
+                </div>
+            </div>
+
+            <!-- Grocery List -->
+            <h4 class="text-xl font-bold text-gray-900 flex items-center mt-8">
+                <span class="bg-green-100 p-2 rounded-lg mr-3">🛒</span> Smart Grocery List
+            </h4>
+            <div class="glass-card rounded-xl p-6">
+                <ul class="space-y-3">
+                    {% for item in plan.grocery_list %}
+                    <li class="flex items-center text-gray-700">
+                        <svg class="h-5 w-5 text-green-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7">
+                            </path>
+                        </svg>
+                        {{ item }}
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    {% if plan.nutritionist_notes %}
+    <div class="mt-8 glass-card border-l-4 border-blue-500 p-6 rounded-r-xl">
+        <div class="flex">
+            <div class="flex-shrink-0">
+                <svg class="h-6 w-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <div class="ml-4">
+                <h3 class="text-lg font-bold text-blue-900">Nutritionist Note</h3>
+                <p class="mt-2 text-blue-800">{{ plan.nutritionist_notes }}</p>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Action Buttons -->
+    <div class="mt-10 flex justify-center space-x-4">
+        {% if plan.status == 'AI-Generated' or plan.status == 'Pending Review' %}
+        <a href="#"
+            class="px-8 py-3 bg-white border border-gray-300 rounded-xl text-gray-700 font-bold hover:bg-gray-50 transition-colors shadow-sm">
+            ✏️ Edit Plan
+        </a>
+        <a href="{{ url_for('confirm_plan', plan_id=plan.id) }}"
+            class="px-8 py-3 bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-xl font-bold hover:from-green-700 hover:to-emerald-700 transition-all shadow-lg transform hover:-translate-y-0.5">
+            ✅ Confirm & Pay
+        </a>
+        {% endif %}
+    </div>
+</div>
+
+<script>
+    const mealStatus = {};
+    const totalMeals = {{ plan.meals| length }};
+
+    function markMeal(mealType, status, btn) {
+        // Reset buttons for this meal
+        const parent = btn.parentElement;
+        const completeBtn = parent.querySelector('.meal-btn-complete');
+        const incompleteBtn = parent.querySelector('.meal-btn-incomplete');
+
+        completeBtn.classList.remove('bg-green-100', 'text-green-700');
+        incompleteBtn.classList.remove('bg-red-100', 'text-red-700');
+
+        // Hide feedback form
+        document.getElementById('feedback-' + mealType).classList.add('hidden');
+
+        if (status === 'completed') {
+            btn.classList.add('bg-green-100', 'text-green-700');
+            mealStatus[mealType] = true;
+        } else {
+            btn.classList.add('bg-red-100', 'text-red-700');
+            mealStatus[mealType] = true;
+            showFeedback(mealType);
+        }
+
+        checkDayCompletion();
+    }
+
+    function showFeedback(mealType) {
+        const el = document.getElementById('feedback-' + mealType);
+        el.classList.remove('hidden');
+    }
+
+    function checkDayCompletion() {
+        const markedMeals = Object.keys(mealStatus).length;
+        const btn = document.getElementById('complete-day-btn');
+
+        if (markedMeals >= totalMeals) {
+            btn.disabled = false;
+            btn.classList.remove('bg-gray-300', 'cursor-not-allowed');
+            btn.classList.add('bg-green-600', 'hover:bg-green-700', 'hover:-translate-y-1');
+        }
+    }
+
+    function toggleWater(btn) {
+        if (btn.classList.contains('opacity-40')) {
+            btn.classList.remove('opacity-40');
+            btn.classList.add('opacity-100', 'scale-110');
+        } else {
+            btn.classList.add('opacity-40');
+            btn.classList.remove('opacity-100', 'scale-110');
+        }
+    }
+</script>
+{% endblock %}

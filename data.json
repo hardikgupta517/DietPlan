@@ -1,0 +1,1720 @@
+{
+    "plans": {
+        "4cdaeae5-12ae-447d-8054-954b39b663df": {
+            "id": "4cdaeae5-12ae-447d-8054-954b39b663df",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:40:32.244433",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "cost": 150,
+            "meals": {
+                "breakfast": "Idli Sambar",
+                "lunch": "Curd Rice",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Chapati + Kurma",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice."
+        },
+        "6c6e8c82-69ca-4a0a-b19f-cd2199c95096": {
+            "id": "6c6e8c82-69ca-4a0a-b19f-cd2199c95096",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:50:50.755755",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 163,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "394d1436-8298-425c-b50a-fa65ed39c2eb": {
+            "id": "394d1436-8298-425c-b50a-fa65ed39c2eb",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:50:50.786206",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "cost": 171,
+            "meals": {
+                "breakfast": "Idli Sambar",
+                "lunch": "Lemon Rice",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Chapati + Kurma",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice."
+        },
+        "6c593712-a244-4de5-a986-2a7fbc6dcbcb": {
+            "id": "6c593712-a244-4de5-a986-2a7fbc6dcbcb",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:53:39.669960",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 168,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Dal Tadka + Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "8d7892bd-d3a8-4ce7-99ab-4af01e69cc0e": {
+            "id": "8d7892bd-d3a8-4ce7-99ab-4af01e69cc0e",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:53:39.706886",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "cost": 168,
+            "meals": {
+                "breakfast": "Upma",
+                "lunch": "Sambar Rice",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Rasam Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice."
+        },
+        "f0c7b6ca-1269-4dad-ae75-036c061a06bc": {
+            "id": "f0c7b6ca-1269-4dad-ae75-036c061a06bc",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-11-22T22:54:34.309054",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 9,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "e124be86-d4d8-4194-84fd-83b16627036a": {
+            "id": "e124be86-d4d8-4194-84fd-83b16627036a",
+            "user_details": {
+                "budget": null,
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-11-22T22:55:43.948721",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 187,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Dal Tadka + Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "edcf2828-6216-4158-9ecf-f1e8b52bdfff": {
+            "id": "edcf2828-6216-4158-9ecf-f1e8b52bdfff",
+            "user_details": {
+                "budget": "",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-11-22T22:55:43.969468",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 169,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "79031e25-56c1-4dc9-9725-d3d846f3db48": {
+            "id": "79031e25-56c1-4dc9-9725-d3d846f3db48",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-11-22T22:55:43.994462",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 0,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Mix Veg + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "8e532916-266d-49ce-9ca9-b04b093b9ece": {
+            "id": "8e532916-266d-49ce-9ca9-b04b093b9ece",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:55:56.626622",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 162,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "241fcff6-fa97-487b-bd32-acc94a972556": {
+            "id": "241fcff6-fa97-487b-bd32-acc94a972556",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:55:56.672853",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "cost": 156,
+            "meals": {
+                "breakfast": "Idli Sambar",
+                "lunch": "Sambar Rice",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Vegetable Stew + Appam",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice."
+        },
+        "0e0aae5e-c7a2-4489-a8c6-a2e1ae7f50fb": {
+            "id": "0e0aae5e-c7a2-4489-a8c6-a2e1ae7f50fb",
+            "user_details": {
+                "budget": "500",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T22:58:13.776403",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "cost": 482,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "4f64c149-032c-4997-a27a-cbc86a24b8db": {
+            "id": "4f64c149-032c-4997-a27a-cbc86a24b8db",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1"
+            },
+            "generated_at": "2025-11-22T23:04:31.962978",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 178,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "9926dea4-d5ab-486e-86b9-0eb3978d762b": {
+            "id": "9926dea4-d5ab-486e-86b9-0eb3978d762b",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "3"
+            },
+            "generated_at": "2025-11-22T23:04:31.987544",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 154,
+            "subscription_fee": 1200,
+            "duration": 3,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "07050777-44b2-445a-8a58-63de63be15f4": {
+            "id": "07050777-44b2-445a-8a58-63de63be15f4",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "6"
+            },
+            "generated_at": "2025-11-22T23:04:32.009875",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 151,
+            "subscription_fee": 2000,
+            "duration": 6,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Mix Veg + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "e54bdb50-17c3-481f-bded-c5c54dda9a52": {
+            "id": "e54bdb50-17c3-481f-bded-c5c54dda9a52",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1"
+            },
+            "generated_at": "2025-11-22T23:04:32.032852",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 0,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Dal Tadka + Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "c30dda6f-8bbe-464a-ad2a-1ff3398df13c": {
+            "id": "c30dda6f-8bbe-464a-ad2a-1ff3398df13c",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T23:11:31.723549",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 152,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "094938d3-0953-4a14-8367-a11aeb038aed": {
+            "id": "094938d3-0953-4a14-8367-a11aeb038aed",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": null,
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T23:13:19.675273",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 163,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "bcf809b4-e473-437f-81df-8f44f3ce221e": {
+            "id": "bcf809b4-e473-437f-81df-8f44f3ce221e",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "duration": null,
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T23:13:19.723442",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "cost": 168,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Upma",
+                "lunch": "Curd Rice",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Rasam Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice."
+        },
+        "edf2783f-5c62-45fa-8385-7c405d1e4089": {
+            "id": "edf2783f-5c62-45fa-8385-7c405d1e4089",
+            "user_details": {
+                "budget": "100",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-11-22T23:19:25.957859",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 87,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "0928b6b1-da28-4c37-b917-bba57f283cac": {
+            "id": "0928b6b1-da28-4c37-b917-bba57f283cac",
+            "user_details": {
+                "budget": "25",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-12-17T11:29:14.455935",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 0,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Mix Veg + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "51b6eb17-6c77-4643-9c0f-cf0b90d726cd": {
+            "id": "51b6eb17-6c77-4643-9c0f-cf0b90d726cd",
+            "user_details": {
+                "budget": "800",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": "diabetes",
+                "allergies": null
+            },
+            "generated_at": "2025-12-17T11:30:24.545522",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "cost": 755,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "64a26188-7474-4f64-8c03-e9c3ba5f8181": {
+            "id": "64a26188-7474-4f64-8c03-e9c3ba5f8181",
+            "user_details": {
+                "budget": "800",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "6",
+                "medical_conditions": "none",
+                "allergies": null
+            },
+            "generated_at": "2025-12-17T11:32:21.938210",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 762,
+            "subscription_fee": 2000,
+            "duration": 6,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Dal Makhani + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "e4989e2b-e648-4d6a-9798-978823228894": {
+            "id": "e4989e2b-e648-4d6a-9798-978823228894",
+            "user_details": {
+                "budget": null,
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-12-17T11:37:46.631402",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 172,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Poha",
+                "lunch": "Aloo Gobi + Roti",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Dal Tadka + Rice",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "bb27d9b1-2187-4d74-8ece-2c3048f0439c": {
+            "id": "bb27d9b1-2187-4d74-8ece-2c3048f0439c",
+            "user_details": {
+                "budget": "",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-12-17T11:37:46.658987",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 172,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Paneer Bhurji + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "7a1e365e-0c39-4873-98d6-8945a2587a92": {
+            "id": "7a1e365e-0c39-4873-98d6-8945a2587a92",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss"
+            },
+            "generated_at": "2025-12-17T11:37:46.683292",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 0,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd",
+                "lunch": "Rajma Chawal",
+                "snack_1": "Fruit (Apple/Banana)",
+                "dinner": "Mix Veg + Roti",
+                "snack_2": "Green Tea + Roasted Chana"
+            },
+            "grocery_list": [
+                "Rice",
+                "Dal",
+                "Vegetables",
+                "Oil",
+                "Spices"
+            ],
+            "nutritionist_notes": ""
+        },
+        "30cb47fb-6d7d-4ee3-8e71-6840c5b12a35": {
+            "id": "30cb47fb-6d7d-4ee3-8e71-6840c5b12a35",
+            "user_details": {
+                "budget": "8000",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": [
+                    "hypertension",
+                    "Fatty Liver"
+                ],
+                "allergies": null
+            },
+            "generated_at": "2025-12-17T19:33:52.703159",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "cost": 7966,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Dal Makhani + Roti - Creamy black lentil curry served with 2 whole wheat rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 1
+        },
+        "16eacaa6-f064-47b0-b48e-f557add99b97": {
+            "id": "16eacaa6-f064-47b0-b48e-f557add99b97",
+            "patient_id": "PID-9005",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "5000",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "3",
+                "medical_conditions": [
+                    "thyroid"
+                ],
+                "allergies": null,
+                "patient_id": "PID-9005",
+                "name": "Guest"
+            },
+            "generated_at": "2025-12-17T22:45:32.413815",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "cost": 4985,
+            "subscription_fee": 1200,
+            "duration": 3,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Aloo Gobi + Roti - Potato and cauliflower stir-fry served with 2 rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "8daf1772-7446-49ff-8d23-433502a376dd": {
+            "id": "8daf1772-7446-49ff-8d23-433502a376dd",
+            "patient_id": "PID-6301",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "1000",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": [
+                    "thyroid"
+                ],
+                "allergies": null,
+                "patient_id": "PID-6301",
+                "name": "Guest"
+            },
+            "generated_at": "2026-01-24T21:04:36.459152",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "cost": 986,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Dal Makhani + Roti - Creamy black lentil curry served with 2 whole wheat rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Paneer Bhurji + Roti - Scrambled cottage cheese with spices served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "c2f1d6a6-9848-4eb5-9e51-db691e46ec1e": {
+            "id": "c2f1d6a6-9848-4eb5-9e51-db691e46ec1e",
+            "patient_id": "PID-8872",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "250",
+                "region": "east",
+                "diet_type": "non-vegetarian",
+                "goal": "muscle_gain",
+                "duration": "3",
+                "medical_conditions": [
+                    "diabetes"
+                ],
+                "allergies": null,
+                "patient_id": "PID-8872",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-02T11:45:58.014527",
+            "status": "Nutritionist Verified",
+            "calories": 2500,
+            "cost": 216,
+            "subscription_fee": 1200,
+            "duration": 3,
+            "meals": {
+                "breakfast": "Sandwich - Whole wheat bread sandwich with cucumber, tomato, and mint chutney.",
+                "lunch": "Chicken Curry + Rice - Spicy chicken curry served with steamed rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Soup + Salad - Tomato soup served with fresh garden salad.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "Please reduce simple carbs and eat more lean proteins. Let's monitor blood sugar weekly.",
+            "current_day": 1
+        },
+        "c3ba86b1-cc00-4368-9620-71554d295e1d": {
+            "id": "c3ba86b1-cc00-4368-9620-71554d295e1d",
+            "patient_id": "PID-2794",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": [],
+                "allergies": null,
+                "patient_id": "PID-2794",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-03T10:44:12.292685",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "cost": 175,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "8fb86d16-76a8-4292-b51d-946e8878c654": {
+            "id": "8fb86d16-76a8-4292-b51d-946e8878c654",
+            "patient_id": "PID-6608",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "500",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": [],
+                "allergies": null,
+                "weight": "65",
+                "height": "150",
+                "patient_id": "PID-6608",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-08T20:42:37.307112",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 28.9,
+            "bmi_status": "Overweight",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 456,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "553a4cb5-6604-48f4-b591-51b6342dcda2": {
+            "id": "553a4cb5-6604-48f4-b591-51b6342dcda2",
+            "patient_id": "PID-4380",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "800",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "medical_conditions": [
+                    "diabetes"
+                ],
+                "allergies": null,
+                "weight": "75",
+                "height": "175",
+                "patient_id": "PID-4380",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T10:42:56.776124",
+            "status": "Nutritionist Verified",
+            "calories": 1500,
+            "bmi": 24.5,
+            "bmi_status": "Normal Weight",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 761,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "2ca0d1f4-b993-4b61-ac93-dfdc697b7d87": {
+            "id": "2ca0d1f4-b993-4b61-ac93-dfdc697b7d87",
+            "patient_id": "PID-5496",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": null,
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "patient_id": "PID-5496",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:42.849683",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 182,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Poha - Flattened rice cooked with onions, potatoes, and peanuts.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "d9f5f0b6-eac7-4c5d-8ffb-56d9734eb219": {
+            "id": "d9f5f0b6-eac7-4c5d-8ffb-56d9734eb219",
+            "patient_id": "PID-3782",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "patient_id": "PID-3782",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:42.873393",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 172,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Paneer Bhurji + Roti - Scrambled cottage cheese with spices served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "c6ef4e01-ef97-42df-a577-8027e99b66d7": {
+            "id": "c6ef4e01-ef97-42df-a577-8027e99b66d7",
+            "patient_id": "PID-6906",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "patient_id": "PID-6906",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:42.895537",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 20,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Dal Makhani + Roti - Creamy black lentil curry served with 2 whole wheat rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "92e3c0fe-d879-4b32-ae41-8cc511cff02a": {
+            "id": "92e3c0fe-d879-4b32-ae41-8cc511cff02a",
+            "patient_id": "PID-3978",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": null,
+                "medical_conditions": [
+                    "none"
+                ],
+                "allergies": null,
+                "weight": null,
+                "height": null,
+                "patient_id": "PID-3978",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:58.983611",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 151,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Paneer Bhurji + Roti - Scrambled cottage cheese with spices served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "cd2ad91d-35c6-482d-b0bd-10d9982bb0d0": {
+            "id": "cd2ad91d-35c6-482d-b0bd-10d9982bb0d0",
+            "patient_id": "PID-5593",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "south",
+                "diet_type": "vegetarian",
+                "goal": "maintenance",
+                "duration": null,
+                "medical_conditions": [
+                    "diabetes"
+                ],
+                "allergies": null,
+                "weight": null,
+                "height": null,
+                "patient_id": "PID-5593",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:59.034204",
+            "status": "Nutritionist Verified",
+            "calories": 2000,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 250,
+                "protein_g": 150,
+                "fats_g": 44
+            },
+            "cost": 165,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Upma - Semolina porridge cooked with vegetables and mild spices.",
+                "lunch": "Sambar Rice - Rice cooked with lentils and mixed vegetables.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Rasam Rice - Spicy tamarind soup served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "Approved. Reduce rice.",
+            "current_day": 0
+        },
+        "f8ccbf82-778d-4ce8-90ef-8385c1c5fba4": {
+            "id": "f8ccbf82-778d-4ce8-90ef-8385c1c5fba4",
+            "patient_id": "PID-1185",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "patient_id": "PID-1185",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:59.499198",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 187,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "3115e559-c930-4c9d-8cd0-9bca473b889f": {
+            "id": "3115e559-c930-4c9d-8cd0-9bca473b889f",
+            "patient_id": "PID-7768",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "3",
+                "patient_id": "PID-7768",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:59.524578",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 152,
+            "subscription_fee": 1200,
+            "duration": 3,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Dal Makhani + Roti - Creamy black lentil curry served with 2 whole wheat rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "a4714f22-4ba0-4940-bf5b-b7bc57b35e8f": {
+            "id": "a4714f22-4ba0-4940-bf5b-b7bc57b35e8f",
+            "patient_id": "PID-8455",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "6",
+                "patient_id": "PID-8455",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:59.550517",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 189,
+            "subscription_fee": 2000,
+            "duration": 6,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Aloo Gobi + Roti - Potato and cauliflower stir-fry served with 2 rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "f127b39c-f8b5-48c1-aa78-3036f0fff8e2": {
+            "id": "f127b39c-f8b5-48c1-aa78-3036f0fff8e2",
+            "patient_id": "PID-6386",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "patient_id": "PID-6386",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:29:59.581496",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 20,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Aloo Gobi + Roti - Potato and cauliflower stir-fry served with 2 rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Paneer Bhurji + Roti - Scrambled cottage cheese with spices served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "4e92ec6c-0484-467e-8470-8598b7f27d03": {
+            "id": "4e92ec6c-0484-467e-8470-8598b7f27d03",
+            "patient_id": "PID-9023",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "patient_id": "PID-9023",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:30:44.586427",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 152,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Dal Makhani + Roti - Creamy black lentil curry served with 2 whole wheat rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "646a25fe-1c14-4323-8d5f-bd60e0b591e9": {
+            "id": "646a25fe-1c14-4323-8d5f-bd60e0b591e9",
+            "patient_id": "PID-5201",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "3",
+                "patient_id": "PID-5201",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:30:44.612192",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 185,
+            "subscription_fee": 1200,
+            "duration": 3,
+            "meals": {
+                "breakfast": "Paratha with Curd - 2 Whole wheat parathas served with 1 cup low-fat curd.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Mix Veg + Roti - Mixed vegetable curry served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "d4cdb96a-df9f-4ebc-9940-a564bcbf9e0a": {
+            "id": "d4cdb96a-df9f-4ebc-9940-a564bcbf9e0a",
+            "patient_id": "PID-9009",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "200",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "6",
+                "patient_id": "PID-9009",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:30:44.641283",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 176,
+            "subscription_fee": 2000,
+            "duration": 6,
+            "meals": {
+                "breakfast": "Besan Chilla - Savory gram flour pancakes with chopped vegetables.",
+                "lunch": "Rajma Chawal - Kidney beans curry served with steamed basmati rice.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Paneer Bhurji + Roti - Scrambled cottage cheese with spices served with 2 rotis.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        },
+        "b9304887-f6ff-4071-8104-24856fe23720": {
+            "id": "b9304887-f6ff-4071-8104-24856fe23720",
+            "patient_id": "PID-9090",
+            "user_name": "Guest",
+            "user_details": {
+                "budget": "20",
+                "region": "north",
+                "diet_type": "vegetarian",
+                "goal": "weight_loss",
+                "duration": "1",
+                "patient_id": "PID-9090",
+                "name": "Guest"
+            },
+            "generated_at": "2026-07-11T11:30:44.679430",
+            "status": "AI-Generated",
+            "calories": 1500,
+            "bmi": 0,
+            "bmi_status": "Unknown",
+            "macros": {
+                "carbs_g": 187,
+                "protein_g": 112,
+                "fats_g": 33
+            },
+            "cost": 20,
+            "subscription_fee": 500,
+            "duration": 1,
+            "meals": {
+                "breakfast": "Poha - Flattened rice cooked with onions, potatoes, and peanuts.",
+                "lunch": "Aloo Gobi + Roti - Potato and cauliflower stir-fry served with 2 rotis.",
+                "snack_1": "Fruit (Apple/Banana) - 1 Medium piece (approx 100 cal)",
+                "dinner": "Dal Tadka + Rice - Yellow lentil curry with garlic tempering served with rice.",
+                "snack_2": "Green Tea + Roasted Chana - 1 Cup tea + 1/2 cup chana"
+            },
+            "grocery_list": [
+                "Rice (1kg) - 3500 cal",
+                "Dal (500g) - 1700 cal",
+                "Vegetables (Seasonal) - 500 cal",
+                "Oil (1L) - 9000 cal",
+                "Spices (Mix) - 0 cal",
+                "Fruits (1 Dozen) - 1000 cal",
+                "Milk/Curd (1L) - 600 cal"
+            ],
+            "nutritionist_notes": "",
+            "current_day": 0
+        }
+    },
+    "rules": {
+        "calories_per_goal": {
+            "weight_loss": 1500,
+            "muscle_gain": 2500,
+            "maintenance": 2000
+        },
+        "substitutions": {
+            "paneer": [
+                "tofu",
+                "soy chunks",
+                "chicken breast"
+            ],
+            "rice": [
+                "brown rice",
+                "quinoa",
+                "chapati"
+            ]
+        }
+    },
+    "notifications": []
+}

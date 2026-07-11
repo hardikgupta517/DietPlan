@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header">
+                    <ul class="nav nav-tabs card-header-tabs" id="loginTabs" role="tablist">
+                        <li class="nav-item">
+                            <a class="nav-link active" id="user-tab" data-toggle="tab" href="#user" role="tab"
+                                aria-controls="user" aria-selected="true">User Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" id="nutritionist-tab" data-toggle="tab" href="#nutritionist" role="tab"
+                                aria-controls="nutritionist" aria-selected="false">Nutritionist Login</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-body">
+                    <div class="tab-content" id="loginTabsContent">
+                        <!-- User Login -->
+                        <div class="tab-pane fade show active" id="user" role="tabpanel" aria-labelledby="user-tab">
+                            <form action="{{ url_for('login_post') }}" method="POST">
+                                <input type="hidden" name="role" value="user">
+                                <div class="form-group">
+                                    <label for="user_email">Email address</label>
+                                    <input type="email" class="form-control" id="user_email" name="email" required
+                                        placeholder="Enter email">
+                                </div>
+                                <div class="form-group" id="user-otp-group" style="display:none;">
+                                    <label for="user_otp">OTP</label>
+                                    <input type="text" class="form-control" id="user_otp" name="otp"
+                                        placeholder="Enter OTP">
+                                </div>
+                                <button type="button" class="btn btn-secondary" id="send-user-otp">Send OTP</button>
+                                <button type="submit" class="btn btn-primary" id="user-login-btn"
+                                    style="display:none;">Login</button>
+                            </form>
+                        </div>
+
+                        <!-- Nutritionist Login -->
+                        <div class="tab-pane fade" id="nutritionist" role="tabpanel" aria-labelledby="nutritionist-tab">
+                            <form action="{{ url_for('login_post') }}" method="POST">
+                                <input type="hidden" name="role" value="nutritionist">
+                                <div class="form-group">
+                                    <label for="nutri_email">Email address</label>
+                                    <input type="email" class="form-control" id="nutri_email" name="email" required
+                                        placeholder="Enter email">
+                                </div>
+                                <div class="form-group" id="nutri-otp-group" style="display:none;">
+                                    <label for="nutri_otp">OTP</label>
+                                    <input type="text" class="form-control" id="nutri_otp" name="otp"
+                                        placeholder="Enter OTP">
+                                </div>
+                                <button type="button" class="btn btn-secondary" id="send-nutri-otp">Send OTP</button>
+                                <button type="submit" class="btn btn-primary" id="nutri-login-btn"
+                                    style="display:none;">Login</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Simple mock script to handle OTP UI toggle
+    document.getElementById('send-user-otp').addEventListener('click', function () {
+        document.getElementById('user-otp-group').style.display = 'block';
+        document.getElementById('user-login-btn').style.display = 'block';
+        this.style.display = 'none';
+        alert('OTP sent to your email (Mock: 1234)');
+    });
+
+    document.getElementById('send-nutri-otp').addEventListener('click', function () {
+        document.getElementById('nutri-otp-group').style.display = 'block';
+        document.getElementById('nutri-login-btn').style.display = 'block';
+        this.style.display = 'none';
+        alert('OTP sent to your email (Mock: 1234)');
+    });
+</script>
+{% endblock %}

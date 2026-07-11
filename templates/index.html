@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-3xl mx-auto fade-in-up">
+    <div class="text-center mb-12">
+        <h1 class="text-5xl font-bold mb-4 tracking-tight">
+            <span class="gradient-text">Personalized Diet Plans</span>
+        </h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            AI-generated, Nutritionist-verified, and tailored to your budget. Start your health journey today.
+        </p>
+    </div>
+
+    <div class="glass-card rounded-2xl p-8 sm:p-10">
+        <form action="/generate" method="POST" class="space-y-8">
+            <div class="grid grid-cols-1 gap-y-8 gap-x-8 sm:grid-cols-2">
+                <!-- Budget -->
+                <div class="space-y-2">
+                    <label for="budget" class="block text-sm font-semibold text-gray-700">Daily Budget</label>
+                    <div class="relative rounded-xl shadow-sm">
+                        <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+                            <span class="text-gray-500 font-medium">₹</span>
+                        </div>
+                        <input type="number" name="budget" id="budget"
+                            class="block w-full pl-10 pr-4 py-3 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow"
+                            placeholder="200" required>
+                    </div>
+                </div>
+
+                <!-- Region -->
+                <div class="space-y-2">
+                    <label for="region" class="block text-sm font-semibold text-gray-700">Cuisine Region</label>
+                    <select id="region" name="region"
+                        class="block w-full py-3 px-4 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow bg-white">
+                        <option value="north">North Indian</option>
+                        <option value="south">South Indian</option>
+                        <option value="east">East Indian</option>
+                        <option value="west">West Indian</option>
+                    </select>
+                </div>
+
+                <!-- Diet Type -->
+                <div class="space-y-2">
+                    <label for="diet_type" class="block text-sm font-semibold text-gray-700">Diet Preference</label>
+                    <select id="diet_type" name="diet_type"
+                        class="block w-full py-3 px-4 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow bg-white">
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="non-vegetarian">Non-Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="eggetarian">Eggetarian</option>
+                    </select>
+                </div>
+
+                <!-- Goal -->
+                <div class="space-y-2">
+                    <label for="goal" class="block text-sm font-semibold text-gray-700">Health Goal</label>
+                    <select id="goal" name="goal"
+                        class="block w-full py-3 px-4 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow bg-white">
+                        <option value="weight_loss">Weight Loss</option>
+                        <option value="muscle_gain">Muscle Gain</option>
+                        <option value="maintenance">Maintenance</option>
+                    </select>
+                </div>
+
+                <!-- Weight -->
+                <div class="space-y-2">
+                    <label for="weight" class="block text-sm font-semibold text-gray-700">Weight (kg)</label>
+                    <input type="number" name="weight" id="weight" step="0.1" min="30" max="300"
+                        class="block w-full py-3 px-4 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow bg-white"
+                        placeholder="e.g. 70" required>
+                </div>
+                
+                <!-- Height -->
+                <div class="space-y-2">
+                    <label for="height" class="block text-sm font-semibold text-gray-700">Height (cm)</label>
+                    <input type="number" name="height" id="height" min="100" max="250"
+                        class="block w-full py-3 px-4 border-gray-200 rounded-xl focus:ring-green-500 focus:border-green-500 transition-shadow bg-white"
+                        placeholder="e.g. 175" required>
+                </div>
+
+                <!-- Duration -->
+                <div class="space-y-2 sm:col-span-2">
+                    <label for="duration" class="block text-sm font-semibold text-gray-700">AI Subscription Plan</label>
+                    <div class="grid grid-cols-3 gap-4">
+                        <label class="cursor-pointer">
+                            <input type="radio" name="duration" value="1" class="peer sr-only" checked>
+                            <div
+                                class="rounded-xl border-2 border-gray-200 p-4 text-center hover:border-green-500 peer-checked:border-green-600 peer-checked:bg-green-50 transition-all">
+                                <div class="font-bold text-gray-900">1 Month</div>
+                                <div class="text-sm text-green-600">₹500</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="duration" value="3" class="peer sr-only">
+                            <div
+                                class="rounded-xl border-2 border-gray-200 p-4 text-center hover:border-green-500 peer-checked:border-green-600 peer-checked:bg-green-50 transition-all">
+                                <div class="font-bold text-gray-900">3 Months</div>
+                                <div class="text-sm text-green-600">₹1200</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="duration" value="6" class="peer sr-only">
+                            <div
+                                class="rounded-xl border-2 border-gray-200 p-4 text-center hover:border-green-500 peer-checked:border-green-600 peer-checked:bg-green-50 transition-all">
+                                <div class="font-bold text-gray-900">6 Months</div>
+                                <div class="text-sm text-green-600">₹2000</div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Medical Conditions -->
+            <div class="space-y-4">
+                <label class="block text-sm font-semibold text-gray-700">Medical Conditions
+                    <span class="text-gray-400 font-normal">(Select all that apply)</span></label>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <label class="flex items-center space-x-3 p-3 border rounded-xl hover:bg-gray-50 cursor-pointer">
+                        <input type="checkbox" name="medical_conditions" value="diabetes"
+                            class="h-5 w-5 text-green-600 rounded focus:ring-green-500">
+                        <span class="text-gray-700">Diabetes (Type 2)</span>
+                        <button type="button" class="text-xs text-blue-500 ml-auto hover:underline"
+                            onclick="showWiki('diabetes')">ℹ️ Info</button>
+                    </label>
+
+                    <label class="flex items-center space-x-3 p-3 border rounded-xl hover:bg-gray-50 cursor-pointer">
+                        <input type="checkbox" name="medical_conditions" value="pcos"
+                            class="h-5 w-5 text-green-600 rounded focus:ring-green-500">
+                        <span class="text-gray-700">PCOS/PCOD</span>
+                        <button type="button" class="text-xs text-blue-500 ml-auto hover:underline"
+                            onclick="showWiki('pcos')">ℹ️ Info</button>
+                    </label>
+
+                    <label class="flex items-center space-x-3 p-3 border rounded-xl hover:bg-gray-50 cursor-pointer">
+                        <input type="checkbox" name="medical_conditions" value="hypertension"
+                            class="h-5 w-5 text-green-600 rounded focus:ring-green-500">
+                        <span class="text-gray-700">Hypertension</span>
+                        <button type="button" class="text-xs text-blue-500 ml-auto hover:underline"
+                            onclick="showWiki('hypertension')">ℹ️ Info</button>
+                    </label>
+
+                    <label class="flex items-center space-x-3 p-3 border rounded-xl hover:bg-gray-50 cursor-pointer">
+                        <input type="checkbox" name="medical_conditions" value="thyroid"
+                            class="h-5 w-5 text-green-600 rounded focus:ring-green-500">
+                        <span class="text-gray-700">Thyroid</span>
+                        <button type="button" class="text-xs text-blue-500 ml-auto hover:underline"
+                            onclick="showWiki('thyroid')">ℹ️ Info</button>
+                    </label>
+                </div>
+
+                <div class="mt-2">
+                    <div class="mt-2 text-left">
+                        <label for="other_condition" class="block text-sm font-medium text-gray-700">Detailed Condition
+                            Search</label>
+                        <div class="relative mt-1">
+                            <input type="text" name="other_condition" id="other_condition" list="conditions-list"
+                                class="block w-full border-gray-300 rounded-md shadow-sm focus:ring-green-500 focus:border-green-500 sm:text-sm pl-4 pr-10 py-2"
+                                placeholder="Type to search (e.g. 'Thyroid') or enter your own...">
+                            <div
+                                class="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none text-gray-400">
+                                🔍
+                            </div>
+                        </div>
+                    </div>
+
+                    <datalist id="conditions-list">
+                        <option value="Diabetes Type 1">
+                        <option value="Diabetes Type 2">
+                        <option value="Hypertension (High BP)">
+                        <option value="Hypothyroidism">
+                        <option value="Hyperthyroidism">
+                        <option value="PCOS / PCOD">
+                        <option value="High Cholesterol">
+                        <option value="Gout / Uric Acid">
+                        <option value="Gluten Intolerance">
+                        <option value="Lactose Intolerance">
+                        <option value="Anemia">
+                        <option value="Fatty Liver">
+                        <option value="Kidney Stones">
+                        <option value="Acid Reflux / GERD">
+                    </datalist>
+
+                    <p class="text-xs text-blue-600 mt-1 flex items-center">
+                        <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        Selecting a condition triggers a professional Nutritionist Review.
+                    </p>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit"
+                        class="w-full flex justify-center py-4 px-6 border border-transparent rounded-xl shadow-lg text-lg font-bold text-white bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transform transition hover:-translate-y-0.5">
+                        Generate My Personalized Plan
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Wiki Modal -->
+<div id="wikiModal" class="fixed inset-0 bg-gray-600 bg-opacity-50 hidden overflow-y-auto h-full w-full z-50">
+    <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+        <div class="mt-3 text-center">
+            <h3 class="text-lg leading-6 font-medium text-gray-900" id="wikiTitle">Medical Condition</h3>
+            <div class="mt-2 px-7 py-3">
+                <p class="text-sm text-gray-500" id="wikiContent">
+                    Description goes here.
+                </p>
+            </div>
+            <div class="items-center px-4 py-3">
+                <button id="okBtn"
+                    class="px-4 py-2 bg-green-500 text-white text-base font-medium rounded-md w-full shadow-sm hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-300"
+                    onclick="closeWiki()">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const wikiData = {
+        'diabetes': "Diabetes mellitus is a metabolic disease that causes high blood sugar. The hormone insulin moves sugar from the blood into your cells to be stored or used for energy. With diabetes, your body either doesn't make enough insulin or can't effectively use the insulin it makes.",
+        'pcos': "Polycystic ovary syndrome (PCOS) is a hormonal disorder common among women of reproductive age. Women with PCOS may have infrequent or prolonged menstrual periods or excess male hormone (androgen) levels. The ovaries may develop numerous small collections of fluid (follicles) and fail to regularly release eggs.",
+        'hypertension': "High blood pressure (hypertension) is a common condition in which the long-term force of the blood against your artery walls is high enough that it may eventually cause health problems, such as heart disease.",
+        'thyroid': "Thyroid disease is a general term for a medical condition that keeps your thyroid from making the right amount of hormones. Your thyroid typically makes hormones that keep your body functioning normally. When the thyroid makes too much thyroid hormone, your body uses energy too quickly."
+    };
+
+    function showWiki(condition) {
+        document.getElementById('wikiTitle').innerText = condition.charAt(0).toUpperCase() + condition.slice(1);
+        document.getElementById('wikiContent').innerText = wikiData[condition] || "No information available.";
+        document.getElementById('wikiModal').classList.remove('hidden');
+    }
+
+    function closeWiki() {
+        document.getElementById('wikiModal').classList.add('hidden');
+    }
+</script>
+{% endblock %}
